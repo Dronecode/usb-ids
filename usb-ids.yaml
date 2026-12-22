@@ -106,3 +106,13 @@ manufacturers:
         board: DroneerX6
         date: 2026-09-15
         px4_board: droneer/x6
+
+  - name: Bear Metal
+    px4_vendor: bearmetal
+    contact: info@bearmetal.eu
+    blocks: ["0x0020"]  # 0x0020-0x002F
+    pids:
+      - pid: "0x0020"
+        board: Karu VMU
+        date: 2026-12-13
+        px4_board: bearmetal/karu-vmu
