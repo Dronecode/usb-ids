@@ -116,3 +116,13 @@ manufacturers:
         board: Karu VMU
         date: 2026-12-13
         px4_board: bearmetal/karu-vmu
+
+  - name: SkyPulse
+    px4_vendor: skypulse
+    contact: support@skypulse.com
+    blocks: ["0x1760"]  # 0x1760-0x176F
+    pids:
+      - pid: "0x1767"
+        board: SkyPulse Helios
+        date: 2026-12-30
+        px4_board: skypulse/helios
